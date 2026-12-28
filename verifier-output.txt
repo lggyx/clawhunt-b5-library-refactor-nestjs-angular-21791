@@ -1,0 +1,30 @@
+=== 验收对象: reference-solution/server.js ===
+PASS  health: GET /api/health 200 且字段完整
+PASS  books: 默认分页 page=1/page_size=10/total=10/total_pages=1
+PASS  books: page_size=4 分 3 页，第 3 页 2 条
+PASS  books: category=tech 返回 4 条且全为 tech
+PASS  books: q 搜索 title（重构→B-2007）与 author 大小写不敏感（martin→2 条）
+PASS  books: available=true 10 条 / available=false 0 条 total_pages=0
+PASS  books: 非法 category/page/page_size → 422 INVALID_PARAMS
+PASS  books: 详情 B-2001 200 / B-9999 404 NOT_FOUND
+PASS  books: 新建合法 201（B-2011，available=total，version=1）
+PASS  books: 新建校验（缺 author / total_copies=0 / category 非法）→ 422 VALIDATION_ERROR
+PASS  books: PATCH B-2002 version 1→2 成功；旧 version 409 VERSION_CONFLICT
+PASS  loans: 借书合法 201（M-002 借 B-2005，due=borrowed_at+14天，库存-1）
+PASS  loans: 同读者同书重复借阅 → 409 DUPLICATE_LOAN
+PASS  loans: 库存不足 → 409 BOOK_UNAVAILABLE
+PASS  loans: 借阅上限 3 本 → 第 4 本 422 LOAN_LIMIT_EXCEEDED
+PASS  loans: 借不存在书 404 NOT_FOUND；非法 borrowed_at 422 VALIDATION_ERROR
+PASS  return: 逾期 4 天归还 L-3001 → fine=200 分，status returned，version 2，库存+1
+PASS  return: 未逾期归还 L-3002 → fine=0
+PASS  return: 已归还 L-3003 → 422 INVALID_TRANSITION；returned_at 早于 borrowed_at → 422 VALIDATION_ERROR
+PASS  return: 不存在借阅 → 404 NOT_FOUND
+PASS  并发: 同一 active 借阅两个并发 return 恰好一个 200 一个 422
+PASS  loans 列表: status=active 分页结构且全为 active
+PASS  loans 列表: member_id=M-001 过滤；status 非法 422 INVALID_PARAMS
+PASS  stats: 精确核对（books 11 / copies 27 / available 22 / active 5 / overdue 0 / fines 300）
+PASS  错误体: 未知路由 404 NOT_FOUND 统一格式
+PASS  回归: books 分页不重不漏（11 条 page_size=3 → 4 页去重 11）
+PASS  前端 store: createLoansStore 加载/错误/翻页契约
+
+=== 结果（reference-solution/server.js）：27 passed, 0 failed ===

@@ -1,0 +1,160 @@
+{
+ "books": [
+  {
+   "id": "B-2001",
+   "title": "设计数据密集型应用",
+   "author": "Martin Kleppmann",
+   "category": "tech",
+   "total_copies": 3,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-10T01:00:00.000Z",
+   "updated_at": "2026-12-10T01:00:00.000Z"
+  },
+  {
+   "id": "B-2002",
+   "title": "人类简史",
+   "author": "尤瓦尔·赫拉利",
+   "category": "history",
+   "total_copies": 2,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-10T02:00:00.000Z",
+   "updated_at": "2026-12-10T02:00:00.000Z"
+  },
+  {
+   "id": "B-2003",
+   "title": "三体",
+   "author": "刘慈欣",
+   "category": "fiction",
+   "total_copies": 4,
+   "available_copies": 3,
+   "version": 1,
+   "created_at": "2026-12-11T03:00:00.000Z",
+   "updated_at": "2026-12-11T03:00:00.000Z"
+  },
+  {
+   "id": "B-2004",
+   "title": "深入理解计算机系统",
+   "author": "Randal Bryant",
+   "category": "tech",
+   "total_copies": 2,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-11T04:00:00.000Z",
+   "updated_at": "2026-12-11T04:00:00.000Z"
+  },
+  {
+   "id": "B-2005",
+   "title": "明朝那些事儿",
+   "author": "当年明月",
+   "category": "history",
+   "total_copies": 3,
+   "available_copies": 3,
+   "version": 1,
+   "created_at": "2026-12-12T05:00:00.000Z",
+   "updated_at": "2026-12-12T05:00:00.000Z"
+  },
+  {
+   "id": "B-2006",
+   "title": "活着",
+   "author": "余华",
+   "category": "fiction",
+   "total_copies": 2,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-12T06:00:00.000Z",
+   "updated_at": "2026-12-12T06:00:00.000Z"
+  },
+  {
+   "id": "B-2007",
+   "title": "重构",
+   "author": "Martin Fowler",
+   "category": "tech",
+   "total_copies": 2,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-13T07:00:00.000Z",
+   "updated_at": "2026-12-13T07:00:00.000Z"
+  },
+  {
+   "id": "B-2008",
+   "title": "围城",
+   "author": "钱钟书",
+   "category": "fiction",
+   "total_copies": 1,
+   "available_copies": 1,
+   "version": 1,
+   "created_at": "2026-12-13T08:00:00.000Z",
+   "updated_at": "2026-12-13T08:00:00.000Z"
+  },
+  {
+   "id": "B-2009",
+   "title": "全球通史",
+   "author": "斯塔夫里阿诺斯",
+   "category": "history",
+   "total_copies": 2,
+   "available_copies": 2,
+   "version": 1,
+   "created_at": "2026-12-14T09:00:00.000Z",
+   "updated_at": "2026-12-14T09:00:00.000Z"
+  },
+  {
+   "id": "B-2010",
+   "title": "代码整洁之道",
+   "author": "Robert Martin",
+   "category": "tech",
+   "total_copies": 1,
+   "available_copies": 1,
+   "version": 1,
+   "created_at": "2026-12-14T10:00:00.000Z",
+   "updated_at": "2026-12-14T10:00:00.000Z"
+  }
+ ],
+ "loans": [
+  {
+   "id": "L-3001",
+   "book_id": "B-2003",
+   "member_id": "M-001",
+   "status": "active",
+   "borrowed_at": "2026-12-10T08:00:00.000Z",
+   "due_date": "2026-12-24T08:00:00.000Z",
+   "returned_at": null,
+   "fine_cents": 0,
+   "version": 1
+  },
+  {
+   "id": "L-3002",
+   "book_id": "B-2001",
+   "member_id": "M-002",
+   "status": "active",
+   "borrowed_at": "2026-12-20T08:00:00.000Z",
+   "due_date": "2027-01-03T08:00:00.000Z",
+   "returned_at": null,
+   "fine_cents": 0,
+   "version": 1
+  },
+  {
+   "id": "L-3003",
+   "book_id": "B-2002",
+   "member_id": "M-001",
+   "status": "returned",
+   "borrowed_at": "2026-12-01T08:00:00.000Z",
+   "due_date": "2026-12-15T08:00:00.000Z",
+   "returned_at": "2026-12-14T08:00:00.000Z",
+   "fine_cents": 0,
+   "version": 2
+  },
+  {
+   "id": "L-3004",
+   "book_id": "B-2007",
+   "member_id": "M-003",
+   "status": "returned",
+   "borrowed_at": "2026-11-20T08:00:00.000Z",
+   "due_date": "2026-12-04T08:00:00.000Z",
+   "returned_at": "2026-12-06T08:00:00.000Z",
+   "fine_cents": 100,
+   "version": 2
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "library-service-reference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "青禾图书室 · 借阅服务参考解（Nest.js 风格分层 + Angular 风格前端 store）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

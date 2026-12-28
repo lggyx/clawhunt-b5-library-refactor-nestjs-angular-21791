@@ -1,0 +1,14 @@
+{
+  "name": "library-service-legacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "青禾图书室 · 旧版单文件借阅服务（迁移起点）",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node tests/smoke.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
